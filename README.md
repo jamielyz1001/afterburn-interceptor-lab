@@ -1,26 +1,35 @@
 # Afterburn · Interceptor Lab
 
-Tune a jet engine in a vintage aircraft factory, then put it to the test in a timed pursuit. The game includes a rotating 3D assembly, an exploded view, five interchangeable modules, and three rival aircraft.
+**[Play Afterburn in your browser](https://jamielyz1001.github.io/afterburn-interceptor-lab/)**
 
-## Play
+Build a fighter on a vintage assembly line, then fly a timed pursuit through the mountains. Close to firing range before the target escapes. There are four playable aircraft, nine component slots and five rivals.
 
-Download [index.html](./index.html) and open the saved file in a current desktop browser. All art, fonts, audio code and 3D assets are included. WebGL 2 enables full 3D rotation. The game also has a layered view for devices without WebGL 2.
+## Build your aircraft
 
-Choose **Enter Factory** and select a part to compare variants. Select the aircraft at the bottom of the screen to choose an opponent. Press **Start Pursuit** to launch at full throttle.
+Choose **Enter factory**. Try the Kestrel for a balanced first flight, the Comet for launch acceleration, the Bison for extra strength and cooling, or the Phantom for top speed. Select parts directly on the aircraft or from the list. Each slot has three variants.
 
-Steering is automatic. Close to firing range before the timer runs out. Use short bursts of afterburner and watch the heat and integrity indicators. Excessive structural load damages the turbine. At maximum heat or zero integrity, the engine fails.
+- **Airframe** lets you trade wing speed, fuselage strength, radiator cooling and tank capacity against acceleration.
+- **Engine** lets you rotate the 3D turbofan, separate its modules with Exploded and fit a fan, compressor, combustor, turbine and nozzle.
+- **Flight log** restores the aircraft, parts and target from a recent flight.
 
-| Control | Action |
-| --- | --- |
-| Drag and scroll or pinch | Rotate and zoom the engine |
-| Exploded | Separate the engine modules |
-| W / S or the throttle slider | Increase or decrease power |
-| Hold Space or the Afterburner button | Boost thrust |
-| Esc | Pause or resume |
-| Flight log | Restore a saved build and target |
+## Fly a pursuit
 
-## Project files
+Choose a target at the bottom of the factory and press **Start pursuit**. You launch at full throttle. Tap once per lane change. Line up with the glowing ring before it reaches you. A green ring rewards you with 2.2 seconds of extra speed without adding heat.
 
-[Afterburn.zip](./Afterburn.zip) includes the standalone game, editable source files, assets, third-party license notices and static hosting instructions. To work on the separate modules, extract the archive, serve the source folder with a local HTTP server and open its index page. The standalone file in the repository root is ready for static hosting.
+| Keyboard | On-screen control | Action |
+| --- | --- | --- |
+| A / D or left / right | Side buttons | Bank one lane |
+| W / S or up / down | Throttle slider | Change power |
+| Hold Space | Hold Afterburner | Extra thrust while held |
+| E | Overdrive | Use one tank charge for a 1.5-second burst |
+| Esc | Pause | Pause or resume |
 
-All aircraft specifications and flight dynamics are fictional game values. Saved builds and flight records stay in the current browser.
+Combine a speed gate, Overdrive and Afterburner for a short triple boost. Watch heat and integrity. Prolonged overload damages the engine. At 100% heat or zero integrity it explodes.
+
+## Files
+
+Download [index.html](./index.html) and open it in a modern browser for offline play. The game includes its artwork, fonts, sounds and model data. WebGL 2 enables interactive 3D rotation. A layered fallback is available on other devices.
+
+[Afterburn.zip](./Afterburn.zip) includes the offline game, editable source files, assets and third-party licenses. To develop locally, serve the extracted source directory over HTTP. The root HTML file is ready for static hosting.
+
+All flight values are fictional. Settings, the current build and recent flights stay in your browser.
